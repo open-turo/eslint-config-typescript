@@ -356,6 +356,9 @@ exports[`validate config the flat config is correct for index.js 1`] = `
   "@stylistic/lines-around-comment": [
     0,
   ],
+  "@stylistic/list-style": [
+    0,
+  ],
   "@stylistic/max-len": [
     0,
   ],
@@ -731,6 +734,9 @@ exports[`validate config the flat config is correct for index.js 1`] = `
     2,
   ],
   "@typescript-eslint/no-unsafe-call": [
+    2,
+  ],
+  "@typescript-eslint/no-unsafe-class-instance-assignment": [
     2,
   ],
   "@typescript-eslint/no-unsafe-declaration-merging": [
@@ -2016,6 +2022,7 @@ exports[`validate config the flat config is correct for index.js 1`] = `
     0,
     {
       "format": "^[_a-z][a-zA-Z0-9]*$",
+      "ignoreCallArgumentKeys": false,
     },
   ],
   "sonarjs/function-return-type": [
@@ -2064,6 +2071,9 @@ exports[`validate config the flat config is correct for index.js 1`] = `
     2,
   ],
   "sonarjs/link-with-target-blank": [
+    2,
+  ],
+  "sonarjs/links-identical-texts-different-targets": [
     2,
   ],
   "sonarjs/max-lines": [
@@ -2204,7 +2214,7 @@ exports[`validate config the flat config is correct for index.js 1`] = `
     2,
   ],
   "sonarjs/no-empty-test-file": [
-    2,
+    0,
   ],
   "sonarjs/no-empty-test-title": [
     2,
@@ -3659,6 +3669,9 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
   "@stylistic/lines-around-comment": [
     0,
   ],
+  "@stylistic/list-style": [
+    0,
+  ],
   "@stylistic/max-len": [
     0,
   ],
@@ -4034,6 +4047,9 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     2,
   ],
   "@typescript-eslint/no-unsafe-call": [
+    2,
+  ],
+  "@typescript-eslint/no-unsafe-class-instance-assignment": [
     2,
   ],
   "@typescript-eslint/no-unsafe-declaration-merging": [
@@ -5319,6 +5335,7 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     0,
     {
       "format": "^[_a-z][a-zA-Z0-9]*$",
+      "ignoreCallArgumentKeys": false,
     },
   ],
   "sonarjs/function-return-type": [
@@ -5367,6 +5384,9 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     2,
   ],
   "sonarjs/link-with-target-blank": [
+    2,
+  ],
+  "sonarjs/links-identical-texts-different-targets": [
     2,
   ],
   "sonarjs/max-lines": [
@@ -5507,7 +5527,7 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     2,
   ],
   "sonarjs/no-empty-test-file": [
-    2,
+    0,
   ],
   "sonarjs/no-empty-test-title": [
     2,
@@ -6962,6 +6982,9 @@ exports[`validate config the flat config with vitest is correct for index.js 1`]
   "@stylistic/lines-around-comment": [
     0,
   ],
+  "@stylistic/list-style": [
+    0,
+  ],
   "@stylistic/max-len": [
     0,
   ],
@@ -7337,6 +7360,9 @@ exports[`validate config the flat config with vitest is correct for index.js 1`]
     2,
   ],
   "@typescript-eslint/no-unsafe-call": [
+    2,
+  ],
+  "@typescript-eslint/no-unsafe-class-instance-assignment": [
     2,
   ],
   "@typescript-eslint/no-unsafe-declaration-merging": [
@@ -8622,6 +8648,7 @@ exports[`validate config the flat config with vitest is correct for index.js 1`]
     0,
     {
       "format": "^[_a-z][a-zA-Z0-9]*$",
+      "ignoreCallArgumentKeys": false,
     },
   ],
   "sonarjs/function-return-type": [
@@ -8670,6 +8697,9 @@ exports[`validate config the flat config with vitest is correct for index.js 1`]
     2,
   ],
   "sonarjs/link-with-target-blank": [
+    2,
+  ],
+  "sonarjs/links-identical-texts-different-targets": [
     2,
   ],
   "sonarjs/max-lines": [
@@ -8810,7 +8840,7 @@ exports[`validate config the flat config with vitest is correct for index.js 1`]
     2,
   ],
   "sonarjs/no-empty-test-file": [
-    2,
+    0,
   ],
   "sonarjs/no-empty-test-title": [
     2,
@@ -10352,6 +10382,9 @@ exports[`validate config the flat config with vitest is correct for index.mjs 1`
   "@stylistic/lines-around-comment": [
     0,
   ],
+  "@stylistic/list-style": [
+    0,
+  ],
   "@stylistic/max-len": [
     0,
   ],
@@ -10727,6 +10760,9 @@ exports[`validate config the flat config with vitest is correct for index.mjs 1`
     2,
   ],
   "@typescript-eslint/no-unsafe-call": [
+    2,
+  ],
+  "@typescript-eslint/no-unsafe-class-instance-assignment": [
     2,
   ],
   "@typescript-eslint/no-unsafe-declaration-merging": [
@@ -12012,6 +12048,7 @@ exports[`validate config the flat config with vitest is correct for index.mjs 1`
     0,
     {
       "format": "^[_a-z][a-zA-Z0-9]*$",
+      "ignoreCallArgumentKeys": false,
     },
   ],
   "sonarjs/function-return-type": [
@@ -12060,6 +12097,9 @@ exports[`validate config the flat config with vitest is correct for index.mjs 1`
     2,
   ],
   "sonarjs/link-with-target-blank": [
+    2,
+  ],
+  "sonarjs/links-identical-texts-different-targets": [
     2,
   ],
   "sonarjs/max-lines": [
@@ -12200,7 +12240,7 @@ exports[`validate config the flat config with vitest is correct for index.mjs 1`
     2,
   ],
   "sonarjs/no-empty-test-file": [
-    2,
+    0,
   ],
   "sonarjs/no-empty-test-title": [
     2,
