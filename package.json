@@ -16,7 +16,7 @@
     "eslint-plugin-perfectionist": "5.14.0",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-sonarjs": "4.2.3",
-    "eslint-plugin-unicorn": "56.0.1",
+    "eslint-plugin-unicorn": "81.0.2",
     "typescript-eslint": "8.76.0"
   },
   "devDependencies": {
