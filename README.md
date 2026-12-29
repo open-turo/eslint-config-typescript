@@ -29,7 +29,7 @@ export default turoConfig();
 
 The `turoConfig` function accepts an options object with the following properties:
 
-- `allowModules` - List of modules to allow in the `n/no-unpublished-import` rule. Defaults to `["@jest/globals", "nock"]` for Jest or `["nock"]` for Vitest
+- `allowModules` - List of modules to allow in the `n/no-unpublished-import` rule. Defaults to `["@faker-js/faker", "@jest/globals", "nock"]` for Jest or `["@faker-js/faker", "nock", "vitest"]` for Vitest. An explicit list replaces these defaults.
 - `ignores` - List of patterns to ignore
 - `typescript` - Whether to include typescript rules. Defaults to `true`
 - `ecmaVersion` - The ECMAScript version to use. Defaults to `latest`
