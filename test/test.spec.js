@@ -270,7 +270,7 @@ describe("validate config", () => {
   });
 
   test.each(["jest", "vitest"])(
-    "n/no-unpublished-import allows importing the %s package by default",
+    "n/no-unpublished-import allows %s and Faker by default",
     async (testFramework) => {
       const { default: config } = await import("../index.js");
       const ESLint = await loadESLint({ useFlatConfig: true });
@@ -282,11 +282,26 @@ describe("validate config", () => {
         await linter.calculateConfigForFile(TEST_FILE_PATH);
       const [, { allowModules }] =
         calculatedConfig.rules["n/no-unpublished-import"];
+      expect(allowModules).toContain("@faker-js/faker");
       expect(allowModules).toContain(
         testFramework === "vitest" ? "vitest" : "@jest/globals",
       );
     },
   );
+
+  test("an explicit allowModules list replaces the defaults", async () => {
+    const { default: config } = await import("../index.js");
+    const ESLint = await loadESLint({ useFlatConfig: true });
+    const linter = new ESLint({
+      baseConfig: config({ allowModules: ["nock"] }),
+      overrideConfigFile: true,
+    });
+    const calculatedConfig =
+      await linter.calculateConfigForFile(TEST_FILE_PATH);
+    const [, { allowModules }] =
+      calculatedConfig.rules["n/no-unpublished-import"];
+    expect(allowModules).toEqual(["nock"]);
+  });
 
   test("import/resolver typescript project globs all tsconfigs so files resolve against their own package", async () => {
     const { default: config } = await import("../index.js");

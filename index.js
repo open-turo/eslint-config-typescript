@@ -129,7 +129,8 @@ const importConfig = () =>
     },
   );
 
-const nPluginConfig = (allowModules = ["@jest/globals", "nock"]) =>
+/** @param {string[]} allowModules */
+const nPluginConfig = (allowModules) =>
   eslintConfig.defineConfig({
     extends: [
       nPlugin.configs["flat/recommended"],
@@ -433,7 +434,9 @@ const config = function config(options = {}) {
   }
 
   const defaultAllowModules =
-    testFramework === "vitest" ? ["nock", "vitest"] : ["@jest/globals", "nock"];
+    testFramework === "vitest"
+      ? ["@faker-js/faker", "nock", "vitest"]
+      : ["@faker-js/faker", "@jest/globals", "nock"];
   const allowModules = options.allowModules || defaultAllowModules;
 
   return eslintConfig.defineConfig(
