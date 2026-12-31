@@ -288,6 +288,24 @@ describe("validate config", () => {
     },
   );
 
+  test("does not run Prettier, and turns off the rules that conflict with a formatter", async () => {
+    const { default: config } = await import("../index.js");
+    const ESLint = await loadESLint({ useFlatConfig: true });
+    const linter = new ESLint({
+      baseConfig: config(),
+      overrideConfigFile: true,
+    });
+    const calculatedConfig =
+      await linter.calculateConfigForFile(TEST_FILE_PATH);
+    expect(Object.keys(calculatedConfig.plugins)).not.toContain("prettier");
+    expect(calculatedConfig.rules["prettier/prettier"]).toBeUndefined();
+    // eslint-config-prettier turns these off
+    expect(getRuleSeverity(calculatedConfig.rules, "curly")).toEqual(0);
+    expect(
+      getRuleSeverity(calculatedConfig.rules, "unicorn/no-nested-ternary"),
+    ).toEqual(0);
+  });
+
   test("import/resolver typescript project globs all tsconfigs so files resolve against their own package", async () => {
     const { default: config } = await import("../index.js");
     const ESLint = await loadESLint({ useFlatConfig: true });

@@ -5,13 +5,13 @@
 import eslint from "@eslint/js";
 import tsParser from "@typescript-eslint/parser";
 import vitestPlugin from "@vitest/eslint-plugin";
+import eslintConfigPrettier from "eslint-config-prettier/flat";
 import importPlugin from "eslint-plugin-import";
 import jestPlugin from "eslint-plugin-jest";
 // @ts-expect-error -- No @types for eslint-plugin-json
 import jsonPlugin from "eslint-plugin-json";
 import nPlugin from "eslint-plugin-n";
 import perfectionistPlugin from "eslint-plugin-perfectionist";
-import prettierPluginRecommended from "eslint-plugin-prettier/recommended";
 import sonarjsPlugin from "eslint-plugin-sonarjs";
 import unicornPlugin from "eslint-plugin-unicorn";
 import eslintConfig from "eslint/config";
@@ -443,7 +443,11 @@ const config = function config(options = {}) {
     perfectionistPlugin.configs["recommended-natural"],
     sonarJsConfig(),
     unicornConfig(),
-    prettierPluginRecommended,
+    /**
+     * Turns off the core and plugin rules that conflict with a formatter. Formatting itself is not
+     * linted: run a formatter (oxfmt, or Prettier) on its own.
+     */
+    eslintConfigPrettier,
     jsonPlugin.configs["recommended"],
     useTypescript ? typescriptConfig() : {},
     testConfig({ testFramework, typescript: useTypescript }),

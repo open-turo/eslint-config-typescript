@@ -27,6 +27,8 @@ import turoConfig from "@open-turo/eslint-config-typescript";
 export default turoConfig();
 ```
 
+This config does not format code, and does not run Prettier: format with [oxfmt](https://oxc.rs/docs/guide/usage/formatter.html) (or Prettier) on its own, and check formatting in CI with it. The config includes [`eslint-config-prettier`](https://github.com/prettier/eslint-config-prettier), which turns off the rules that conflict with a formatter. Upgrading from v24? See [the v25 breaking changes](./docs/breaking-changes/v25.md).
+
 The `turoConfig` function accepts an options object with the following properties:
 
 - `allowModules` - List of modules to allow in the `n/no-unpublished-import` rule. Defaults to `["@jest/globals", "nock"]` for Jest or `["nock"]` for Vitest
@@ -98,6 +100,8 @@ Install [pre-commit](https://pre-commit.com/) and the commit hooks:
 pre-commit install
 pre-commit install --hook-type commit-msg
 ```
+
+This repo formats its own files with oxfmt: `npm run format` writes, and `npm run lint` checks formatting along with ESLint.
 
 ## Get Help
 
